@@ -17,7 +17,7 @@ public class Validaciones {
     }
 
     // Validar que el texto sea un número decimal
-    public static boolean validarDecimal(String texto) {
+    public static boolean validarNumeroDecimal(String texto) {
         try {
             Double.parseDouble(texto);
             return true;
