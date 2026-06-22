@@ -7,7 +7,7 @@ public class Validaciones {
     }
 
     // Validar que el texto sea un número entero
-    public static boolean validarEntero(String texto) {
+    public static boolean validarNumeroEntero(String texto) {
         try {
             Integer.parseInt(texto);
             return true;
@@ -29,6 +29,12 @@ public class Validaciones {
     //Validar que el texto sea un correo electrónico
     public static boolean validarCorreoElectronico(String texto) {
         String regex = "^[A-Za-z0-9+_.-]+@(.+)$";
+        return texto.matches(regex);
+    }
+
+    //Validar que el texto sea una fecha en formato dd/MM/yyyy
+    public static boolean validarFecha(String texto) {  
+        String regex = "^\\d{2}/\\d{2}/\\d{4}$";
         return texto.matches(regex);
     }
 }
