@@ -25,4 +25,10 @@ public class Validaciones {
             return false;
         }
     }
+
+    //Validar que el texto sea un correo electrónico
+    public static boolean validarCorreoElectronico(String texto) {
+        String regex = "^[A-Za-z0-9+_.-]+@(.+)$";
+        return texto.matches(regex);
+    }
 }
