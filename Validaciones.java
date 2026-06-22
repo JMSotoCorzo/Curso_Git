@@ -28,7 +28,7 @@ public class Validaciones {
 
     //Validar que el texto sea un correo electrónico
     public static boolean validarCorreoElectronico(String texto) {
-        String regex = "^[A-Za-z0-9+_.-]+@(.+)$";
+        String regex = "[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+";
         return texto.matches(regex);
     }
 
