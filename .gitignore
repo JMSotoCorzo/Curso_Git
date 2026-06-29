@@ -1,0 +1,14 @@
+# Ignorar todos los archivos .log
+*.log
+# Ignorar el directorio node_modules (común en proyectos de Node.js)
+node_modules/
+# Ignorar archivos compilados de Python
+*.pyc
+# Ignorar el archivo de variables de entorno 
+.env
+# Ignorar artefactos de compilación 
+dist/
+build/
+# Ignorar archivos de configuración de IDEs
+.vscode/
+.idea/
